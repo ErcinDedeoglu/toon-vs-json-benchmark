@@ -1,0 +1,12 @@
+{
+  "name": "toon-vs-json-benchmark",
+  "version": "1.0.0",
+  "description": "Token benchmark: TOON vs JSON on banking data across 5 tokenizers and 5 data shapes.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Ercin Dedeoglu (https://ercin.info)",
+  "dependencies": {
+    "@toon-format/toon": "^2.3.0"
+  }
+}

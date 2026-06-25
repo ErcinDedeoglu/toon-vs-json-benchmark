@@ -1,0 +1,248 @@
+{
+  "curve": [
+    {
+      "size": 100,
+      "tokenizer": "deepseek",
+      "json_compact": 10514,
+      "json_pretty": 10514,
+      "toon": 7542,
+      "sav_vs_compact_pct": 28.3,
+      "sav_vs_pretty_pct": 28.3
+    },
+    {
+      "size": 100,
+      "tokenizer": "gpt-4 (cl100k)",
+      "json_compact": 7403,
+      "json_pretty": 10808,
+      "toon": 4947,
+      "sav_vs_compact_pct": 33.2,
+      "sav_vs_pretty_pct": 54.2
+    },
+    {
+      "size": 100,
+      "tokenizer": "gpt-4o (o200k)",
+      "json_compact": 7352,
+      "json_pretty": 10756,
+      "toon": 4889,
+      "sav_vs_compact_pct": 33.5,
+      "sav_vs_pretty_pct": 54.5
+    },
+    {
+      "size": 100,
+      "tokenizer": "llama3",
+      "json_compact": 7389,
+      "json_pretty": 10794,
+      "toon": 4933,
+      "sav_vs_compact_pct": 33.2,
+      "sav_vs_pretty_pct": 54.3
+    },
+    {
+      "size": 100,
+      "tokenizer": "qwen2.5",
+      "json_compact": 10063,
+      "json_pretty": 13468,
+      "toon": 7609,
+      "sav_vs_compact_pct": 24.4,
+      "sav_vs_pretty_pct": 43.5
+    },
+    {
+      "size": 1000,
+      "tokenizer": "deepseek",
+      "json_compact": 104715,
+      "json_pretty": 104715,
+      "toon": 74728,
+      "sav_vs_compact_pct": 28.6,
+      "sav_vs_pretty_pct": 28.6
+    },
+    {
+      "size": 1000,
+      "tokenizer": "gpt-4 (cl100k)",
+      "json_compact": 73687,
+      "json_pretty": 107692,
+      "toon": 48971,
+      "sav_vs_compact_pct": 33.5,
+      "sav_vs_pretty_pct": 54.5
+    },
+    {
+      "size": 1000,
+      "tokenizer": "gpt-4o (o200k)",
+      "json_compact": 73161,
+      "json_pretty": 107165,
+      "toon": 48363,
+      "sav_vs_compact_pct": 33.9,
+      "sav_vs_pretty_pct": 54.9
+    },
+    {
+      "size": 1000,
+      "tokenizer": "llama3",
+      "json_compact": 73587,
+      "json_pretty": 107592,
+      "toon": 48871,
+      "sav_vs_compact_pct": 33.6,
+      "sav_vs_pretty_pct": 54.6
+    },
+    {
+      "size": 1000,
+      "tokenizer": "qwen2.5",
+      "json_compact": 100155,
+      "json_pretty": 134160,
+      "toon": 75441,
+      "sav_vs_compact_pct": 24.7,
+      "sav_vs_pretty_pct": 43.8
+    },
+    {
+      "size": 10000,
+      "tokenizer": "deepseek",
+      "json_compact": 1046719,
+      "json_pretty": 1046719,
+      "toon": 746543,
+      "sav_vs_compact_pct": 28.7,
+      "sav_vs_pretty_pct": 28.7
+    },
+    {
+      "size": 10000,
+      "tokenizer": "gpt-4 (cl100k)",
+      "json_compact": 736234,
+      "json_pretty": 1076239,
+      "toon": 488732,
+      "sav_vs_compact_pct": 33.6,
+      "sav_vs_pretty_pct": 54.6
+    },
+    {
+      "size": 10000,
+      "tokenizer": "gpt-4o (o200k)",
+      "json_compact": 731345,
+      "json_pretty": 1071349,
+      "toon": 482782,
+      "sav_vs_compact_pct": 34.0,
+      "sav_vs_pretty_pct": 54.9
+    },
+    {
+      "size": 10000,
+      "tokenizer": "llama3",
+      "json_compact": 735225,
+      "json_pretty": 1075230,
+      "toon": 487723,
+      "sav_vs_compact_pct": 33.7,
+      "sav_vs_pretty_pct": 54.6
+    },
+    {
+      "size": 10000,
+      "tokenizer": "qwen2.5",
+      "json_compact": 1001064,
+      "json_pretty": 1341069,
+      "toon": 753565,
+      "sav_vs_compact_pct": 24.7,
+      "sav_vs_pretty_pct": 43.8
+    },
+    {
+      "size": 100000,
+      "tokenizer": "gpt-4 (cl100k)",
+      "json_compact": 7361902,
+      "json_pretty": 10761907,
+      "toon": 4886805,
+      "sav_vs_compact_pct": 33.6,
+      "sav_vs_pretty_pct": 54.6
+    },
+    {
+      "size": 100000,
+      "tokenizer": "gpt-4o (o200k)",
+      "json_compact": 7312469,
+      "json_pretty": 10712473,
+      "toon": 4827139,
+      "sav_vs_compact_pct": 34.0,
+      "sav_vs_pretty_pct": 54.9
+    }
+  ],
+  "shapes": [
+    {
+      "shape": "narrow",
+      "json_compact": 246286,
+      "json_pretty": 406290,
+      "toon": 162712,
+      "csv": 152889,
+      "yaml": 289589,
+      "sav_vs_compact_pct": 33.9,
+      "sav_vs_pretty_pct": 60.0
+    },
+    {
+      "shape": "uniform_flat",
+      "json_compact": 731345,
+      "json_pretty": 1071349,
+      "toon": 482782,
+      "csv": 473964,
+      "yaml": 844590,
+      "sav_vs_compact_pct": 34.0,
+      "sav_vs_pretty_pct": 54.9
+    },
+    {
+      "shape": "wide",
+      "json_compact": 1698613,
+      "json_pretty": 2478617,
+      "toon": 995661,
+      "csv": 977269,
+      "yaml": 2028582,
+      "sav_vs_compact_pct": 41.4,
+      "sav_vs_pretty_pct": 59.8
+    },
+    {
+      "shape": "semi_uniform",
+      "json_compact": 671298,
+      "json_pretty": 999410,
+      "toon": 788347,
+      "csv": null,
+      "yaml": 778632,
+      "sav_vs_compact_pct": -17.4,
+      "sav_vs_pretty_pct": 21.1
+    },
+    {
+      "shape": "nested",
+      "json_compact": 907021,
+      "json_pretty": 1565275,
+      "toon": 1036099,
+      "csv": null,
+      "yaml": 1095488,
+      "sav_vs_compact_pct": -14.2,
+      "sav_vs_pretty_pct": 33.8
+    }
+  ],
+  "tokenizer_compare": [
+    {
+      "tokenizer": "deepseek",
+      "json_compact": 1046719,
+      "toon": 746543,
+      "sav_vs_compact_pct": 28.7
+    },
+    {
+      "tokenizer": "gpt-4 (cl100k)",
+      "json_compact": 736234,
+      "toon": 488732,
+      "sav_vs_compact_pct": 33.6
+    },
+    {
+      "tokenizer": "gpt-4o (o200k)",
+      "json_compact": 731345,
+      "toon": 482782,
+      "sav_vs_compact_pct": 34.0
+    },
+    {
+      "tokenizer": "llama3",
+      "json_compact": 735225,
+      "toon": 487723,
+      "sav_vs_compact_pct": 33.7
+    },
+    {
+      "tokenizer": "qwen2.5",
+      "json_compact": 1001064,
+      "toon": 753565,
+      "sav_vs_compact_pct": 24.7
+    }
+  ],
+  "tokenizers": [
+    "deepseek",
+    "gpt-4 (cl100k)",
+    "gpt-4o (o200k)",
+    "llama3",
+    "qwen2.5"
+  ]
+}

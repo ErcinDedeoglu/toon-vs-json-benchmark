@@ -1,0 +1,10 @@
+{
+  "saved_tokens_vs_compact_100k": 2485206,
+  "saved_tokens_vs_pretty_100k": 5885210,
+  "rows_in_128k_json_compact": 1751,
+  "rows_in_128k_toon": 2652,
+  "extra_rows_pct_same_window": 51.5,
+  "per_500row_request_json": 36560,
+  "per_500row_request_toon": 24135,
+  "per_500row_saved": 12425
+}

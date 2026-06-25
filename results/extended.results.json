@@ -1,0 +1,1469 @@
+[
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 152889,
+    "chars": 327884
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 152889,
+    "chars": 327884
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "qwen2.5",
+    "tokens": 237756,
+    "chars": 327884
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "deepseek",
+    "tokens": 233740,
+    "chars": 327884
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "llama3",
+    "tokens": 152889,
+    "chars": 327884
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 246286,
+    "chars": 787872
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 250184,
+    "chars": 787872
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "qwen2.5",
+    "tokens": 335051,
+    "chars": 787872
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "deepseek",
+    "tokens": 353735,
+    "chars": 787872
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "llama3",
+    "tokens": 250184,
+    "chars": 787872
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 406290,
+    "chars": 1207880
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 410189,
+    "chars": 1207880
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "qwen2.5",
+    "tokens": 495056,
+    "chars": 1207880
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "deepseek",
+    "tokens": 353735,
+    "chars": 1207880
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "llama3",
+    "tokens": 410189,
+    "chars": 1207880
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 162712,
+    "chars": 347723
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 162712,
+    "chars": 347723
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "qwen2.5",
+    "tokens": 247582,
+    "chars": 347723
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "deepseek",
+    "tokens": 233567,
+    "chars": 347723
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "llama3",
+    "tokens": 162712,
+    "chars": 347723
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 289589,
+    "chars": 747868
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 291546,
+    "chars": 747868
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "qwen2.5",
+    "tokens": 376413,
+    "chars": 747868
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "deepseek",
+    "tokens": 323731,
+    "chars": 747868
+  },
+  {
+    "dataset": "narrow_n10000",
+    "shape": "narrow",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "llama3",
+    "tokens": 291546,
+    "chars": 747868
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 907021,
+    "chars": 2844532
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 900835,
+    "chars": 2844532
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "qwen2.5",
+    "tokens": 1136879,
+    "chars": 2844532
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "deepseek",
+    "tokens": 1185424,
+    "chars": 2844532
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "llama3",
+    "tokens": 899798,
+    "chars": 2844532
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 1565275,
+    "chars": 5147190
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 1579090,
+    "chars": 5147190
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "qwen2.5",
+    "tokens": 1815134,
+    "chars": 5147190
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "deepseek",
+    "tokens": 1185424,
+    "chars": 5147190
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "llama3",
+    "tokens": 1578053,
+    "chars": 5147190
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 1036099,
+    "chars": 2997068
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 1033181,
+    "chars": 2997068
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "qwen2.5",
+    "tokens": 1269228,
+    "chars": 2997068
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "deepseek",
+    "tokens": 1026267,
+    "chars": 2997068
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "llama3",
+    "tokens": 1032144,
+    "chars": 2997068
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 1095488,
+    "chars": 2934178
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 1092570,
+    "chars": 2934178
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "qwen2.5",
+    "tokens": 1328614,
+    "chars": 2934178
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "deepseek",
+    "tokens": 1036176,
+    "chars": 2934178
+  },
+  {
+    "dataset": "nested_n10000",
+    "shape": "nested",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "llama3",
+    "tokens": 1091533,
+    "chars": 2934178
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 671298,
+    "chars": 2074912
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 672120,
+    "chars": 2074912
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "qwen2.5",
+    "tokens": 841932,
+    "chars": 2074912
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "deepseek",
+    "tokens": 890561,
+    "chars": 2074912
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "llama3",
+    "tokens": 671116,
+    "chars": 2074912
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 999410,
+    "chars": 2943208
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 1000233,
+    "chars": 2943208
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "qwen2.5",
+    "tokens": 1170045,
+    "chars": 2943208
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "deepseek",
+    "tokens": 890561,
+    "chars": 2943208
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "llama3",
+    "tokens": 999229,
+    "chars": 2943208
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 788347,
+    "chars": 2206730
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 791187,
+    "chars": 2206730
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "qwen2.5",
+    "tokens": 961002,
+    "chars": 2206730
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "deepseek",
+    "tokens": 819903,
+    "chars": 2206730
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "llama3",
+    "tokens": 790183,
+    "chars": 2206730
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 778632,
+    "chars": 2014940
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 781472,
+    "chars": 2014940
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "qwen2.5",
+    "tokens": 951284,
+    "chars": 2014940
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "deepseek",
+    "tokens": 820184,
+    "chars": 2014940
+  },
+  {
+    "dataset": "semi_uniform_n10000",
+    "shape": "semi_uniform",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "llama3",
+    "tokens": 780468,
+    "chars": 2014940
+  },
+  {
+    "dataset": "uniform_flat_n100000",
+    "shape": "uniform_flat",
+    "size": 100000,
+    "format": "csv",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 4739158,
+    "chars": 9858866
+  },
+  {
+    "dataset": "uniform_flat_n100000",
+    "shape": "uniform_flat",
+    "size": 100000,
+    "format": "csv",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 4768929,
+    "chars": 9858866
+  },
+  {
+    "dataset": "uniform_flat_n100000",
+    "shape": "uniform_flat",
+    "size": 100000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 7312469,
+    "chars": 22458798
+  },
+  {
+    "dataset": "uniform_flat_n100000",
+    "shape": "uniform_flat",
+    "size": 100000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 7361902,
+    "chars": 22458798
+  },
+  {
+    "dataset": "uniform_flat_n100000",
+    "shape": "uniform_flat",
+    "size": 100000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 10712473,
+    "chars": 31458806
+  },
+  {
+    "dataset": "uniform_flat_n100000",
+    "shape": "uniform_flat",
+    "size": 100000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 10761907,
+    "chars": 31458806
+  },
+  {
+    "dataset": "uniform_flat_n100000",
+    "shape": "uniform_flat",
+    "size": 100000,
+    "format": "toon",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 4827139,
+    "chars": 10456896
+  },
+  {
+    "dataset": "uniform_flat_n100000",
+    "shape": "uniform_flat",
+    "size": 100000,
+    "format": "toon",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 4886805,
+    "chars": 10456896
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 473964,
+    "chars": 985889
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 476920,
+    "chars": 985889
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "qwen2.5",
+    "tokens": 741750,
+    "chars": 985889
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "deepseek",
+    "tokens": 746742,
+    "chars": 985889
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "llama3",
+    "tokens": 475911,
+    "chars": 985889
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 731345,
+    "chars": 2245821
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 736234,
+    "chars": 2245821
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "qwen2.5",
+    "tokens": 1001064,
+    "chars": 2245821
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "deepseek",
+    "tokens": 1046719,
+    "chars": 2245821
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "llama3",
+    "tokens": 735225,
+    "chars": 2245821
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 1071349,
+    "chars": 3145829
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 1076239,
+    "chars": 3145829
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "qwen2.5",
+    "tokens": 1341069,
+    "chars": 3145829
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "deepseek",
+    "tokens": 1046719,
+    "chars": 3145829
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "llama3",
+    "tokens": 1075230,
+    "chars": 3145829
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 482782,
+    "chars": 1045702
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 488732,
+    "chars": 1045702
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "qwen2.5",
+    "tokens": 753565,
+    "chars": 1045702
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "deepseek",
+    "tokens": 746543,
+    "chars": 1045702
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "llama3",
+    "tokens": 487723,
+    "chars": 1045702
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 844590,
+    "chars": 2185817
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 841581,
+    "chars": 2185817
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "qwen2.5",
+    "tokens": 1106411,
+    "chars": 2185817
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "deepseek",
+    "tokens": 978726,
+    "chars": 2185817
+  },
+  {
+    "dataset": "uniform_flat_n10000",
+    "shape": "uniform_flat",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "llama3",
+    "tokens": 840572,
+    "chars": 2185817
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "csv",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 47482,
+    "chars": 98834
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "csv",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 47790,
+    "chars": 98834
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "csv",
+    "tokenizer": "qwen2.5",
+    "tokens": 74258,
+    "chars": 98834
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "csv",
+    "tokenizer": "deepseek",
+    "tokens": 74738,
+    "chars": 98834
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "csv",
+    "tokenizer": "llama3",
+    "tokens": 47690,
+    "chars": 98834
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 73161,
+    "chars": 224766
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 73687,
+    "chars": 224766
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "json_compact",
+    "tokenizer": "qwen2.5",
+    "tokens": 100155,
+    "chars": 224766
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "json_compact",
+    "tokenizer": "deepseek",
+    "tokens": 104715,
+    "chars": 224766
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "json_compact",
+    "tokenizer": "llama3",
+    "tokens": 73587,
+    "chars": 224766
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 107165,
+    "chars": 314774
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 107692,
+    "chars": 314774
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "json_pretty",
+    "tokenizer": "qwen2.5",
+    "tokens": 134160,
+    "chars": 314774
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "json_pretty",
+    "tokenizer": "deepseek",
+    "tokens": 104715,
+    "chars": 314774
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "json_pretty",
+    "tokenizer": "llama3",
+    "tokens": 107592,
+    "chars": 314774
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "toon",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 48363,
+    "chars": 104836
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "toon",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 48971,
+    "chars": 104836
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "toon",
+    "tokenizer": "qwen2.5",
+    "tokens": 75441,
+    "chars": 104836
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "toon",
+    "tokenizer": "deepseek",
+    "tokens": 74728,
+    "chars": 104836
+  },
+  {
+    "dataset": "uniform_flat_n1000",
+    "shape": "uniform_flat",
+    "size": 1000,
+    "format": "toon",
+    "tokenizer": "llama3",
+    "tokens": 48871,
+    "chars": 104836
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "csv",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 4793,
+    "chars": 10075
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "csv",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 4824,
+    "chars": 10075
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "csv",
+    "tokenizer": "qwen2.5",
+    "tokens": 7484,
+    "chars": 10075
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "csv",
+    "tokenizer": "deepseek",
+    "tokens": 7537,
+    "chars": 10075
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "csv",
+    "tokenizer": "llama3",
+    "tokens": 4810,
+    "chars": 10075
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "json_compact",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 7352,
+    "chars": 22607
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "json_compact",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 7403,
+    "chars": 22607
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "json_compact",
+    "tokenizer": "qwen2.5",
+    "tokens": 10063,
+    "chars": 22607
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "json_compact",
+    "tokenizer": "deepseek",
+    "tokens": 10514,
+    "chars": 22607
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "json_compact",
+    "tokenizer": "llama3",
+    "tokens": 7389,
+    "chars": 22607
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 10756,
+    "chars": 31615
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 10808,
+    "chars": 31615
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "json_pretty",
+    "tokenizer": "qwen2.5",
+    "tokens": 13468,
+    "chars": 31615
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "json_pretty",
+    "tokenizer": "deepseek",
+    "tokens": 10514,
+    "chars": 31615
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "json_pretty",
+    "tokenizer": "llama3",
+    "tokens": 10794,
+    "chars": 31615
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "toon",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 4889,
+    "chars": 10692
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "toon",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 4947,
+    "chars": 10692
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "toon",
+    "tokenizer": "qwen2.5",
+    "tokens": 7609,
+    "chars": 10692
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "toon",
+    "tokenizer": "deepseek",
+    "tokens": 7542,
+    "chars": 10692
+  },
+  {
+    "dataset": "uniform_flat_n100",
+    "shape": "uniform_flat",
+    "size": 100,
+    "format": "toon",
+    "tokenizer": "llama3",
+    "tokens": 4933,
+    "chars": 10692
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 977269,
+    "chars": 2035253
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 974302,
+    "chars": 2035253
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "qwen2.5",
+    "tokens": 1598674,
+    "chars": 2035253
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "deepseek",
+    "tokens": 1645382,
+    "chars": 2035253
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "csv",
+    "tokenizer": "llama3",
+    "tokens": 973306,
+    "chars": 2035253
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 1698613,
+    "chars": 5235041
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 1712621,
+    "chars": 5235041
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "qwen2.5",
+    "tokens": 2336993,
+    "chars": 5235041
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "deepseek",
+    "tokens": 2495303,
+    "chars": 5235041
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "json_compact",
+    "tokenizer": "llama3",
+    "tokens": 1711625,
+    "chars": 5235041
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 2478617,
+    "chars": 7335049
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 2492626,
+    "chars": 7335049
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "qwen2.5",
+    "tokens": 3116998,
+    "chars": 7335049
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "deepseek",
+    "tokens": 2495303,
+    "chars": 7335049
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "json_pretty",
+    "tokenizer": "llama3",
+    "tokens": 2491630,
+    "chars": 7335049
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 995661,
+    "chars": 2154646
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 1005688,
+    "chars": 2154646
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "qwen2.5",
+    "tokens": 1630063,
+    "chars": 2154646
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "deepseek",
+    "tokens": 1644763,
+    "chars": 2154646
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "toon",
+    "tokenizer": "llama3",
+    "tokens": 1004692,
+    "chars": 2154646
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "gpt-4o (o200k)",
+    "tokens": 2028582,
+    "chars": 5184139
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "gpt-4 (cl100k)",
+    "tokens": 2033025,
+    "chars": 5184139
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "qwen2.5",
+    "tokens": 2657397,
+    "chars": 5184139
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "deepseek",
+    "tokens": 2321854,
+    "chars": 5184139
+  },
+  {
+    "dataset": "wide_n10000",
+    "shape": "wide",
+    "size": 10000,
+    "format": "yaml",
+    "tokenizer": "llama3",
+    "tokens": 2032029,
+    "chars": 5184139
+  }
+]

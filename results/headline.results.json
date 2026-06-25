@@ -1,0 +1,26 @@
+{
+  "rows": 100000,
+  "fields": 10,
+  "toon_chars": 10455033,
+  "json_compact_chars": 22456817,
+  "json_pretty_chars": 31456825,
+  "tokens": {
+    "o200k": {
+      "json_pretty": 10712266,
+      "json_compact": 7312262,
+      "toon": 4827056
+    },
+    "cl100k": {
+      "json_compact": 7362312,
+      "toon": 4887269
+    }
+  },
+  "savings_o200k_vs_compact_pct": 34.0,
+  "savings_o200k_vs_pretty_pct": 54.9,
+  "savings_cl100k_vs_compact_pct": 33.6,
+  "tokens_per_row": {
+    "toon_o200k": 48.27,
+    "json_compact_o200k": 73.12,
+    "json_pretty_o200k": 107.12
+  }
+}
