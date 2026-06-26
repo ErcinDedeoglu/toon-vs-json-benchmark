@@ -2,7 +2,7 @@
 
 **How many tokens does [TOON](https://github.com/toon-format/toon) actually save versus JSON?** I measured it on realistic, synthetic banking data — across **5 tokenizers** and **5 data shapes** — instead of trusting the headline number.
 
-Companion code for the article *TOON vs JSON at Banking Scale: A 100k-Row Sovereign GenAI Benchmark* by [Ercin Dedeoglu](https://ercin.info), AI Architect (sovereign & regulated-banking GenAI, Dubai) → **`<ARTICLE_URL>`**
+Companion code for the article **[TOON vs JSON at Banking Scale: A 100k-Row Sovereign GenAI Benchmark](https://ercin.hashnode.dev/toon-vs-json-banking-benchmark)** by [Ercin Dedeoglu](https://ercin.info), AI Architect (sovereign & regulated-banking GenAI, Dubai).
 
 > Synthetic data only — no real customer records. Every number below is reproducible from the scripts in this repo.
 
